@@ -26,8 +26,21 @@ export function Journey() {
               {e.period}
               <span className={`rounded-full px-2.5 py-0.5 ${i === 0 ? 'bg-accent text-on-accent' : 'border border-line'}`}>{e.tag}</span>
             </div>
-            <h3 className="mt-3 text-2xl font-medium tracking-[-0.025em] md:text-3xl">{e.title}</h3>
-            <p className="mt-1 text-muted">{e.place}</p>
+            <div className="mt-4 flex items-center gap-4 md:gap-5">
+              {e.logo && (
+                <img
+                  src={e.logo.src}
+                  alt={e.logo.alt}
+                  width="219"
+                  height="147"
+                  className="h-14 w-auto shrink-0 rounded-xl ring-1 ring-line md:h-16"
+                />
+              )}
+              <div>
+                <h3 className="text-2xl font-medium tracking-[-0.025em] md:text-3xl">{e.title}</h3>
+                <p className="mt-1 text-muted">{e.place}</p>
+              </div>
+            </div>
             {e.detail && <p className="mt-4 max-w-2xl leading-relaxed text-muted">{e.detail}</p>}
           </Reveal>
         ))}

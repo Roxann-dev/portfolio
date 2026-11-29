@@ -3,7 +3,6 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import { SplitWords } from '../components/ui/SplitWords'
 import { Button } from '../components/ui/Button'
 import { Icon } from '../components/ui/Icon'
-import { Sparkline } from '../components/Sparkline'
 import { profile } from '../data/profile'
 import { scrollToHash } from '../hooks/useSmoothScroll'
 import portrait from '../assets/roxann.webp'
@@ -102,35 +101,10 @@ export function Hero() {
               initial={{ scale: 1.25 }}
               animate={{ scale: 1 }}
               transition={{ duration: 1.8, delay: 0.3, ease }}
-              width="586"
-              height="673"
+              width="755"
+              height="911"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.9, delay: 1.2, ease }}
-            className="absolute -left-3 top-8 sm:-left-10 rounded-2xl border border-line bg-surface/90 px-4 py-3 font-mono text-[12px] leading-relaxed shadow-xl shadow-black/10 backdrop-blur-md"
-          >
-            <span className="text-muted">@</span>
-            <span className="text-accent-ink">RestController</span>
-            <br />
-            <span className="text-muted">class</span> GraduateController
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 1.35, ease }}
-            className="absolute -bottom-6 -right-2 w-[220px] sm:-right-8 rounded-2xl border border-line bg-surface/90 p-4 shadow-xl shadow-black/10 backdrop-blur-md"
-          >
-            <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted">
-              <span>Qualité de l’air</span>
-              <span className="text-accent-ink">5 villes</span>
-            </div>
-            <Sparkline className="mt-3 h-12 w-full" delay={1.6} />
           </motion.div>
         </div>
       </div>

@@ -1,3 +1,5 @@
+import heiLogo from '../assets/hei.png'
+
 export const profile = {
   firstName: 'Roxann',
   lastName: 'Boarlaza',
@@ -21,20 +23,15 @@ export const about = {
     "Et puis il y a les données. Récupérer des mesures via une API, les nettoyer avec pandas, les ranger dans un schéma en étoile, puis les faire parler dans un dashboard Power BI. Les deux se nourrissent : je code mieux depuis que je pense en données, et j'analyse mieux parce que je sais d'où elles viennent.",
     "Je cherche une alternance pour apprendre au contact d'une vraie équipe, livrer des choses utiles, et continuer à progresser vite.",
   ],
-  stats: [
-    { value: 'L3', label: 'Licence Informatique — HEI' },
-    { value: '6', label: 'projets menés de bout en bout' },
-    { value: '43k+', label: 'lignes de données transformées' },
-    { value: '3', label: 'langues parlées' },
-  ],
 }
 
 export const education = [
   {
     period: 'En cours',
     title: 'Licence en Informatique',
-    tag: 'L3 en cours',
+    tag: 'L3',
     place: 'Haute École d’Informatique (HEI), Antananarivo',
+    logo: { src: heiLogo, alt: 'Logo HEI' },
     detail:
       'Back-end (Java, Spring Boot, PostgreSQL), front-end (React, Next.js, Tailwind), architecture logicielle, analyse de données et outillage (OpenAPI, Git, Docker).',
   },
